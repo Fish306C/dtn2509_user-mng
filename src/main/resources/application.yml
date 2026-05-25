@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    username: 'root'
+    password: 'Vinhtu3624@'
+    url: 'jdbc:mysql://localhost:3306/vti_dtn2509_user_mng_spring'
+  jpa:
+    show-sql: true
+    properties:
+      hibernate:
+        default_batch_fetch_size: 10
+server:
+  port: 8181
