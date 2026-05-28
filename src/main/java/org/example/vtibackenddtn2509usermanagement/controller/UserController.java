@@ -3,6 +3,7 @@ package org.example.vtibackenddtn2509usermanagement.controller;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.example.vtibackenddtn2509usermanagement.common.BaseResponse;
+import org.example.vtibackenddtn2509usermanagement.dto.request.user.LoginRequest;
 import org.example.vtibackenddtn2509usermanagement.dto.request.user.UserCreateRequest;
 import org.example.vtibackenddtn2509usermanagement.dto.request.user.UserSearchRequest;
 import org.example.vtibackenddtn2509usermanagement.dto.request.user.UserUpdateRequest;
@@ -89,5 +90,11 @@ public class UserController
     public BaseResponse<List<UserRes>> findUserByDepartmentName(@RequestParam String departmentName)
     {
         return new BaseResponse<>(200, userService.findUserByDepartmentName(departmentName), "User(s) found!");
+    }
+
+    @GetMapping
+    public String login(LoginRequest loginRequest)
+    {
+        return "ok";
     }
 }
